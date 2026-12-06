@@ -50,6 +50,26 @@ background opacity, 10px padding, and initial 100-column by 20-row window.
 Background blur is macOS-only. Ctrl+h/j/k/l remain available to Herdr and Neovim.
 On Windows, the config also searches the per-user Windows font directory.
 
+### Pi
+
+Pi's `one-dark-warmer` theme matches Herdr and Neovim's OneDark Warmer
+palette. It leaves the main background to Kitty or WezTerm and uses Herdr's
+surface colors for messages and tool panels.
+
+```sh
+stow --no-folding -t "$HOME" pi
+```
+
+Run this from the repo root, then select `one-dark-warmer` under **Theme** in
+Pi's `/settings`. If Pi was already open, run `/reload` first. Stow links only
+the theme and the exit extension; Pi's settings, credentials, and sessions
+stay local. When
+updating the palette, keep `pi/.pi/agent/themes/one-dark-warmer.json` in sync
+with `[theme.custom]` in `herdr/.config/herdr/config.toml`.
+
+Type `exit` or `/exit` at Pi's prompt to quit gracefully. The built-in `/quit`
+still works.
+
 ### Telescope Info
 
 (From the nvim kickstarter scripts)
